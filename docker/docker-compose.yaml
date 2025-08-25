@@ -1,0 +1,10 @@
+services:
+  postgres:
+    image: postgres/postgres:latest
+    container_name: postgres
+    restart: no
+    environment:
+      POSTGRES_PASSWORD: mysecretpassword
+      POSTGRES_USER: myuser
+    ports:
+      - "5432:5432"
